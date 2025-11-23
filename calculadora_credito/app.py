@@ -4,7 +4,7 @@ import pandas as pd
 
 # Configuración de la página
 st.set_page_config(
-    page_title="Credit Calculator | Calculadora de Crédito",
+    page_title="Proyecto | Credit Calculator | Calculadora de Credito ",
     page_icon="💰",
     layout="centered"
 )
